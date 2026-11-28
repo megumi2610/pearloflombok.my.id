@@ -196,6 +196,9 @@
       footer a{color:var(--ink-soft);text-decoration:none}
       footer a:hover{color:var(--accent)}
       .fineprint{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+      .wx-id{font-weight:600;color:var(--ink)}
+      .copy-btn{border:1px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;padding:3px 14px;font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer;min-height:1.9rem;margin-left:6px;vertical-align:middle}
+      .copy-btn:hover{border-color:var(--accent);color:var(--accent)}
 
       .fab{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28);text-decoration:none}
       .fab svg{width:30px;height:30px;fill:#fff}
@@ -401,7 +404,7 @@
         <div class="wrap">
           <div class="sec-head">
             <h2 data-i18n="orderH">Cara pesan</h2>
-            <p data-i18n="orderP">Tidak ada keranjang belanja — semua pesanan dilayani langsung lewat WhatsApp agar Anda bisa bertanya soal grade, ukuran, dan stok lebih dulu. Berlaku untuk pembeli di Indonesia maupun luar negeri.</p>
+            <p data-i18n="orderP">Tidak ada keranjang belanja — semua pesanan dilayani langsung lewat WhatsApp agar Anda bisa bertanya soal grade, ukuran, dan stok lebih dulu. Berlaku untuk pembeli di Indonesia maupun luar negeri. Pembeli dari Tiongkok juga bisa menghubungi kami lewat WeChat — ID WeChat kami ada di bagian Hubungi Kami di bawah.</p>
           </div>
           <div class="order-steps">
             <div class="ostep"><div class="n">1</div><h3 data-i18n="o1h">Pilih produk</h3><p data-i18n="o1p">Telusuri katalog, gunakan filter kategori, lalu klik tombol <b>Pesan via WhatsApp</b> pada produk yang diminati.</p></div>
@@ -501,6 +504,8 @@
             <h4 data-i18n="footContact">Hubungi kami</h4>
             <ul>
               <li>WhatsApp: <a id="waFoot" href="#" target="_blank" rel="noopener">0881-0372-43611</a></li>
+              <li>WeChat: <span class="wx-id">wxid_59wth6vl2ztt22</span><button class="copy-btn" id="wxCopy" type="button" data-i18n="copyBtn">Salin ID</button></li>
+              <li data-i18n="wechatHint">Salin ID WeChat di atas, lalu cari dan tambahkan kami di aplikasi WeChat untuk mengobrol langsung.</li>
               <li data-i18n="footHours">Senin–Sabtu, 08.00–20.00 WITA (GMT+8)</li>
               <li data-i18n="footAddress">Mataram, Lombok, Nusa Tenggara Barat</li>
             </ul>
@@ -581,7 +586,7 @@
           care2: "<b>Lap setelah dipakai</b><p>Usap dengan kain lembut yang sedikit lembap untuk mengangkat keringat dan minyak kulit.</p>",
           care3: "<b>Simpan terpisah</b><p>Jauhkan dari perhiasan logam dan batu keras agar permukaan tidak tergores; gunakan kantong kain.</p>",
           care4: "<b>Sering-sering dipakai</b><p>Kelembapan alami kulit justru menjaga kilau mutiara. Mutiara yang lama tersimpan bisa mengering dan kusam.</p>",
-          orderH: "Cara pesan", orderP: "Tidak ada keranjang belanja — semua pesanan dilayani langsung lewat WhatsApp agar Anda bisa bertanya soal grade, ukuran, dan stok lebih dulu. Berlaku untuk pembeli di Indonesia maupun luar negeri.",
+          orderH: "Cara pesan", orderP: "Tidak ada keranjang belanja — semua pesanan dilayani langsung lewat WhatsApp agar Anda bisa bertanya soal grade, ukuran, dan stok lebih dulu. Berlaku untuk pembeli di Indonesia maupun luar negeri. Pembeli dari Tiongkok juga bisa menghubungi kami lewat WeChat — ID WeChat kami ada di bagian Hubungi Kami di bawah.",
           o1h: "Pilih produk", o1p: "Telusuri katalog, gunakan filter kategori, lalu klik tombol <b>Pesan via WhatsApp</b> pada produk yang diminati.",
           o2h: "Konfirmasi & custom", o2p: "Admin membalas dengan foto/video produk asli, pilihan grade, dan ukuran. Minta custom panjang/lingkar bila perlu.",
           o3h: "Bayar & dikirim", o3p: "Transfer bank atau QRIS untuk pembeli Indonesia; transfer SWIFT, Wise, atau PayPal untuk pembeli luar negeri. Pesanan dikemas dalam kotak perhiasan beserta sertifikat/kartu keterangan keaslian, dikirim berasuransi dengan nomor resi ke seluruh dunia.",
@@ -608,6 +613,7 @@
           fq6: "Apakah melayani pembeli dari luar negeri?", fa6: "Ya. Katalog ini tersedia dalam Bahasa Inggris dan Mandarin, harga bisa diminta dalam Rupiah, Dolar AS, atau Yuan Tiongkok (CNY), dan kami mengirim ke Asia, Australia, Eropa, dan Amerika dengan asuransi penuh dan nomor pelacakan. Komunikasi dalam Bahasa Inggris atau Mandarin juga bisa lewat WhatsApp.",
           footAbout: "Katalog mutiara air laut dan air tawar dari pengrajin Lombok, Nusa Tenggara Barat. Setiap perhiasan dirangkai dengan tangan dan diperiksa satu per satu sebelum dikirim — ke seluruh Indonesia dan dunia.",
           footExplore: "Jelajahi", footContact: "Hubungi kami", footHours: "Senin–Sabtu, 08.00–20.00 WITA (GMT+8)", footAddress: "Mataram, Lombok, Nusa Tenggara Barat",
+          copyBtn: "Salin ID", copiedBtn: "Tersalin", wechatHint: "Salin ID WeChat di atas, lalu cari dan tambahkan kami di aplikasi WeChat untuk mengobrol langsung.",
           fineprint: "Harga mutiara berubah mengikuti grade, ukuran butir, dan harga rangka emas/perak — selalu tanyakan harga terbaru dan konfirmasi stok lewat WhatsApp sebelum membayar.",
           mWa: "Pesan via WhatsApp", mBack: "Kembali ke Katalog",
           orderBtn: "Pesan via WhatsApp", detailBtn: "Detail", priceWa: "Harga via WhatsApp", gradePrefix: "Grade",
@@ -653,7 +659,7 @@
           care2: "<b>Wipe after wearing</b><p>Use a soft, slightly damp cloth to lift sweat and skin oils.</p>",
           care3: "<b>Store separately</b><p>Keep away from metal jewelry and hard gemstones so the surface doesn't scratch; use a cloth pouch.</p>",
           care4: "<b>Wear them often</b><p>Your skin's natural moisture actually keeps pearls lustrous. Pearls stored away for too long can dry out and dull.</p>",
-          orderH: "How to order", orderP: "There is no shopping cart — every order is handled personally via WhatsApp so you can ask about grade, size, and stock first. This applies to buyers in Indonesia and abroad alike.",
+          orderH: "How to order", orderP: "There is no shopping cart — every order is handled personally via WhatsApp so you can ask about grade, size, and stock first. This applies to buyers in Indonesia and abroad alike. Buyers from China can also reach us on WeChat — our WeChat ID is in the Contact section below.",
           o1h: "Choose a product", o1p: "Browse the catalog, use the category filters, then tap <b>Order via WhatsApp</b> on the piece you like.",
           o2h: "Confirm & customize", o2p: "We reply with real photos/videos of the item, grade options, and sizes. Ask for a custom length or fit if needed.",
           o3h: "Pay & we ship", o3p: "Bank transfer or QRIS for Indonesian buyers; SWIFT transfer, Wise, or PayPal for international buyers. Your order is packed in a jewelry box with its certificate/authenticity card and shipped insured with tracking, worldwide.",
@@ -680,6 +686,7 @@
           fq6: "Do you serve buyers outside Indonesia?", fa6: "Yes. This catalog is available in English and Mandarin, prices can be quoted in USD or Chinese yuan (CNY), and we ship to Asia, Australia, Europe, and the Americas with full insurance and tracking. We are happy to chat in English or Mandarin on WhatsApp.",
           footAbout: "A catalog of saltwater and freshwater pearls from Lombok artisans, West Nusa Tenggara. Every piece is strung by hand and inspected one by one before shipping — across Indonesia and worldwide.",
           footExplore: "Explore", footContact: "Contact us", footHours: "Monday–Saturday, 08:00–20:00 WITA (GMT+8)", footAddress: "Mataram, Lombok, West Nusa Tenggara, Indonesia",
+          copyBtn: "Copy ID", copiedBtn: "Copied", wechatHint: "Copy the WeChat ID above, then search for it and add us in the WeChat app to chat directly.",
           fineprint: "Pearl prices move with grade, pearl size, and gold/silver frame prices — always ask for the latest price and confirm stock via WhatsApp before paying.",
           mWa: "Order via WhatsApp", mBack: "Back to Catalog",
           orderBtn: "Order via WhatsApp", detailBtn: "Details", priceWa: "Price on WhatsApp", gradePrefix: "Grade",
@@ -725,7 +732,7 @@
           care2: "<b>佩戴后擦拭</b><p>用微湿的软布擦拭,去除汗液和皮肤油脂。</p>",
           care3: "<b>单独存放</b><p>远离金属首饰和硬质宝石,以免表面划伤;请使用布袋存放。</p>",
           care4: "<b>经常佩戴</b><p>皮肤的天然水分反而能保持珍珠的光泽。长期存放的珍珠会变干、失去光泽。</p>",
-          orderH: "订购方式", orderP: "本店没有购物车——所有订单均通过 WhatsApp 一对一处理,方便您先咨询等级、尺寸和库存。印尼国内和海外买家均适用。",
+          orderH: "订购方式", orderP: "本店没有购物车——所有订单均通过 WhatsApp 一对一处理,方便您先咨询等级、尺寸和库存。印尼国内和海外买家均适用。中国买家也可以通过微信联系我们——我们的微信号见页面下方的“联系我们”部分。",
           o1h: "选择产品", o1p: "浏览目录,使用类别筛选,然后点击心仪产品上的<b>通过 WhatsApp 订购</b>按钮。",
           o2h: "确认与定制", o2p: "客服会回复产品的真实照片/视频、等级选项和尺寸。如需定制长度或围度,请直接提出。",
           o3h: "付款与发货", o3p: "印尼买家可银行转账或扫码支付(QRIS);海外买家可通过 SWIFT 电汇、Wise 或 PayPal 付款。订单将装入首饰盒,附证书/真品保证卡,投保并提供物流单号,配送全球。",
@@ -752,6 +759,7 @@
           fq6: "接待海外买家吗?", fa6: "接待。本目录提供中文版本,价格可按人民币(CNY)报价,我们配送亚洲、澳大利亚、欧洲和美洲,全程保险并提供物流单号。您也可以通过 WhatsApp 用中文与我们沟通。",
           footAbout: "来自印度尼西亚西努沙登加拉省龙目岛匠人的海水与淡水珍珠目录。每件首饰均手工串制,发货前逐件检查——配送印尼全国及全球各地。",
           footExplore: "浏览", footContact: "联系我们", footHours: "周一至周六,08:00–20:00 WITA(GMT+8)", footAddress: "印度尼西亚西努沙登加拉省龙目岛马塔兰",
+          copyBtn: "复制微信号", copiedBtn: "已复制", wechatHint: "复制上方微信号,然后在微信应用中搜索并添加我们,即可直接咨询。",
           fineprint: "珍珠价格随等级、珍珠尺寸以及金/银框架价格变动——付款前请务必通过 WhatsApp 咨询最新价格并确认库存。",
           mWa: "通过 WhatsApp 订购", mBack: "返回目录",
           orderBtn: "通过 WhatsApp 订购", detailBtn: "详情", priceWa: "WhatsApp 询价", gradePrefix: "等级",
@@ -1009,6 +1017,30 @@
       document.getElementById("langId").addEventListener("click", function(){ lang = "id"; applyLang(); });
       document.getElementById("langEn").addEventListener("click", function(){ lang = "en"; applyLang(); });
       document.getElementById("langZh").addEventListener("click", function(){ lang = "zh"; applyLang(); });
+
+      // ===== Salin ID WeChat =====
+      var WECHAT_ID = "wxid_59wth6vl2ztt22";
+      var wxBtn = document.getElementById("wxCopy");
+      if(wxBtn){
+        wxBtn.addEventListener("click", function(){
+          function done(){
+            wxBtn.textContent = t("copiedBtn");
+            setTimeout(function(){ wxBtn.textContent = t("copyBtn"); }, 2000);
+          }
+          function fallback(){
+            var ta = document.createElement("textarea");
+            ta.value = WECHAT_ID;
+            ta.style.position = "fixed"; ta.style.opacity = "0";
+            document.body.appendChild(ta); ta.select();
+            try { document.execCommand("copy"); } catch(e){}
+            document.body.removeChild(ta);
+            done();
+          }
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(WECHAT_ID).then(done, fallback);
+          } else { fallback(); }
+        });
+      }
 
       setWaLinks();
       render();
