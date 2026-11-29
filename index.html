@@ -197,6 +197,7 @@
       .ship-card li b{color:var(--ink)}
       .ship-card li svg{width:18px;height:18px;flex:none;color:var(--accent);margin-top:3px}
       .ship-note{margin-top:16px;color:var(--ink-soft);font-size:.92rem;max-width:70ch}
+      .ship-card.crypto{border-top:3px solid var(--gold)}
 
       /* FAQ */
       .faq{max-width:760px}
@@ -255,6 +256,7 @@
           <a href="#pesan-custom" data-i18n="navCustom">Pesan Custom</a>
           <a href="#belajar" data-i18n="navLearn">Belajar Mutiara</a>
           <a href="#cara-pesan" data-i18n="navOrder">Cara Pesan</a>
+          <a href="#pembayaran" data-i18n="navPay">Pembayaran</a>
           <a href="#pengiriman" data-i18n="navShip">Pengiriman</a>
           <a href="#faq" data-i18n="navFaq">Tanya Jawab</a>
         </nav>
@@ -454,6 +456,37 @@
         </div>
       </section>
 
+      <!-- PAYMENT -->
+      <section id="pembayaran" style="padding-top:6px">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 data-i18n="payH">Pembayaran</h2>
+            <p data-i18n="payP">Semua pembayaran dilakukan setelah stok, harga pasti, dan total belanja dikonfirmasi admin lewat WhatsApp atau WeChat — tidak ada pembayaran otomatis di situs ini. Kami tidak pernah meminta pembayaran ke rekening atau alamat selain yang diberikan admin saat konfirmasi.</p>
+          </div>
+          <div class="ship-grid">
+            <div class="ship-card">
+              <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 18h14M6.5 18v-6.5M10.5 18v-6.5M13.5 18v-6.5M17.5 18v-6.5M12 3.5L21 9H3z"/></svg><span data-i18n="payT1h">Transfer bank &amp; pembayaran online</span></h3>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payT1"><b>Indonesia:</b> transfer bank atau QRIS — detail rekening diberikan admin lewat WhatsApp setelah pesanan dikonfirmasi; kami tidak menampilkan nomor rekening di situs ini.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payT2"><b>Luar negeri:</b> transfer bank SWIFT, Wise, atau PayPal — detailnya diberikan admin saat konfirmasi pesanan.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payT3"><b>Setelah membayar,</b> kirim bukti transfer lewat WhatsApp agar pesanan Anda segera diproses.</span></li>
+              </ul>
+            </div>
+            <div class="ship-card crypto">
+              <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.3 8h7.4M12 8v8.5M9.6 10.8h4.8"/></svg><span data-i18n="payC1h">Crypto — USDT</span></h3>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payC1"><b>Kami menerima pembayaran crypto USDT</b> — praktis untuk pembeli internasional yang tidak ingin memakai transfer bank lintas negara.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payC2"><b>Alamat dompet tidak ditampilkan di situs ini.</b> Setelah pesanan Anda dikonfirmasi, hubungi kami lewat WhatsApp atau WeChat untuk meminta alamat pembayaran USDT yang berlaku.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="payC3"><b>Setelah membayar,</b> kirim bukti transaksi / TX hash lewat WhatsApp atau WeChat — pesanan diproses begitu pembayaran terkonfirmasi.</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="order-cta">
+            <a class="btn btn-wa" id="waPay" href="#" target="_blank" rel="noopener" data-i18n="payCta">Tanya Pembayaran via WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
       <!-- SHIPPING -->
       <section id="pengiriman" style="padding-top:6px">
         <div class="wrap">
@@ -533,6 +566,7 @@
               <li><a href="#katalog" data-i18n="navCatalog">Katalog produk</a></li>
               <li><a href="#belajar" data-i18n="navLearn">Belajar mutiara</a></li>
               <li><a href="#cara-pesan" data-i18n="navOrder">Cara pesan</a></li>
+              <li><a href="#pembayaran" data-i18n="navPay">Pembayaran</a></li>
               <li><a href="#pengiriman" data-i18n="navShip">Pengiriman</a></li>
               <li><a href="#faq" data-i18n="navFaq">Tanya jawab</a></li>
             </ul>
@@ -629,6 +663,18 @@
           o2h: "Konfirmasi & custom", o2p: "Admin membalas dengan foto/video butiran asli, pilihan grade, ukuran, dan warna. Untuk pesanan custom, ceritakan bentuk perhiasan yang Anda inginkan.",
           o3h: "Bayar & dikirim", o3p: "Transfer bank atau QRIS untuk pembeli Indonesia; transfer SWIFT, Wise, atau PayPal untuk pembeli luar negeri. Pesanan dikemas aman beserta sertifikat laboratorium, dikirim berasuransi dengan nomor resi ke seluruh dunia.",
           orderCta: "Mulai Chat Sekarang",
+          navPay: "Pembayaran",
+          payH: "Pembayaran", payP: "Semua pembayaran dilakukan setelah stok, harga pasti, dan total belanja dikonfirmasi admin lewat WhatsApp atau WeChat — tidak ada pembayaran otomatis di situs ini. Kami tidak pernah meminta pembayaran ke rekening atau alamat selain yang diberikan admin saat konfirmasi.",
+          payT1h: "Transfer bank & pembayaran online",
+          payT1: "<b>Indonesia:</b> transfer bank atau QRIS — detail rekening diberikan admin lewat WhatsApp setelah pesanan dikonfirmasi; kami tidak menampilkan nomor rekening di situs ini.",
+          payT2: "<b>Luar negeri:</b> transfer bank SWIFT, Wise, atau PayPal — detailnya diberikan admin saat konfirmasi pesanan.",
+          payT3: "<b>Setelah membayar,</b> kirim bukti transfer lewat WhatsApp agar pesanan Anda segera diproses.",
+          payC1h: "Crypto — USDT",
+          payC1: "<b>Kami menerima pembayaran crypto USDT</b> — praktis untuk pembeli internasional yang tidak ingin memakai transfer bank lintas negara.",
+          payC2: "<b>Alamat dompet tidak ditampilkan di situs ini.</b> Setelah pesanan Anda dikonfirmasi, hubungi kami lewat WhatsApp atau WeChat untuk meminta alamat pembayaran USDT yang berlaku.",
+          payC3: "<b>Setelah membayar,</b> kirim bukti transaksi / TX hash lewat WhatsApp atau WeChat — pesanan diproses begitu pembayaran terkonfirmasi.",
+          payCta: "Tanya Pembayaran via WhatsApp",
+          payMsg: "Halo Pearl of Lombok, saya ingin membayar dengan USDT (crypto). Mohon info alamat pembayaran USDT-nya setelah pesanan saya dikonfirmasi. Terima kasih.",
           shipH: "Pengiriman domestik & internasional", shipP: "Kami mengirim dari Mataram, Lombok, Nusa Tenggara Barat ke seluruh Indonesia — dan ke mancanegara dengan kurir internasional berasuransi dan pelacakan penuh.",
           shipDh: "Domestik — Indonesia",
           shipD1: "<b>Kurir:</b> JNE, J&T, dan SiCepat — semua berasuransi, lengkap dengan nomor resi.",
@@ -646,7 +692,7 @@
           fq1: "Apakah mutiaranya benar-benar asli?", fa1: "Ya. Setiap mutiara air laut disertai sertifikat keaslian dari laboratorium gemologi, dan Anda bisa meminta foto/video makro produk sebelum membayar. Ada garansi tukar 7 hari bila produk yang diterima tidak sesuai deskripsi.",
           fq2: "Bisa pesan custom?", fa2: "Bisa. Ceritakan perhiasan yang ingin Anda buat — kalung, gelang, cincin, anting, liontin, dan lain-lain — lewat WhatsApp. Kami sediakan butiran mutiara lautnya sesuai grade, ukuran, warna, dan jumlah yang Anda butuhkan; perangkaiannya bisa Anda lakukan sendiri atau lewat pengrajin Anda.",
           fq3: "Berapa ongkir dan berapa lama pengiriman?", fa3: "Pengiriman dari Mataram, Lombok, Nusa Tenggara Barat via ekspedisi berasuransi: 2–4 hari untuk Jawa–Bali dan 3–7 hari untuk wilayah lain di Indonesia. Untuk luar negeri via DHL/FedEx/EMS: 3–5 hari kerja ke Asia Tenggara, 5–10 hari ke Asia, Australia & Eropa, dan 7–14 hari ke Amerika. Ongkir dihitung per alamat saat konfirmasi di WhatsApp; pajak impor di negara tujuan ditanggung pembeli.",
-          fq4: "Pembayarannya bagaimana?", fa4: "Transfer bank (BCA, BRI, Mandiri) atau QRIS setelah stok dan total harga dikonfirmasi admin. Pembeli dari luar negeri bisa membayar lewat transfer bank SWIFT, Wise, atau PayPal. Pembayaran hanya dilakukan setelah Anda menerima foto/video produk yang akan dikirim.",
+          fq4: "Pembayarannya bagaimana?", fa4: "Transfer bank (BCA, BRI, Mandiri) atau QRIS setelah stok dan total harga dikonfirmasi admin. Pembeli dari luar negeri bisa membayar lewat transfer bank SWIFT, Wise, atau PayPal. Kami juga menerima pembayaran crypto USDT — alamat dompet diberikan lewat WhatsApp atau WeChat setelah pesanan dikonfirmasi (tidak ditampilkan di situs ini), lalu kirim bukti / TX hash lewat chat yang sama untuk konfirmasi. Pembayaran hanya dilakukan setelah Anda menerima foto/video produk yang akan dikirim.",
           fq5: "Apakah ada harga grosir?", fa5: "Ada. Harga per butir mengikuti kisaran per gram pada grade-nya, ukuran (mm), dan berat butir — dan selalu dikonfirmasi lewat WhatsApp. Untuk pembelian di atas 50 butir, tanyakan harga grosir; cocok untuk pengrajin dan penjual kembali.",
           fq6: "Apakah melayani pembeli dari luar negeri?", fa6: "Ya. Harga hanya diberikan lewat WhatsApp — dalam Rupiah, atau Dolar AS / Yuan Tiongkok (CNY) bila diminta — dan katalog ini tersedia dalam Bahasa Inggris dan Mandarin. Kami mengirim ke Asia, Australia, Eropa, dan Amerika dengan asuransi penuh dan nomor pelacakan.",
           footAbout: "Katalog butiran mutiara air laut South Sea dari Lombok, Nusa Tenggara Barat. Kami hanya menjual butiran lepas per grade — dan menerima pesanan custom: Anda yang membayangkan perhiasannya, kami yang menyediakan butirannya. Pengiriman ke seluruh Indonesia dan dunia.",
@@ -713,6 +759,18 @@
           o2h: "Confirm & customize", o2p: "We reply with real photos/videos of the pearls, plus grade, size, and color options. For custom orders, describe the piece you have in mind.",
           o3h: "Pay & we ship", o3p: "Bank transfer or QRIS for Indonesian buyers; SWIFT transfer, Wise, or PayPal for international buyers. Your order is packed securely with its laboratory certificate and shipped insured with tracking, worldwide.",
           orderCta: "Start Chatting Now",
+          navPay: "Payment",
+          payH: "Payment", payP: "All payments are made after stock, the exact price, and your total are confirmed by our team on WhatsApp or WeChat — there is no automatic checkout on this site. We never ask for payment to any account or address other than the one our team gives you at confirmation.",
+          payT1h: "Bank transfer & online payments",
+          payT1: "<b>Indonesia:</b> bank transfer or QRIS — account details are given by our team on WhatsApp after your order is confirmed; we do not publish account numbers on this site.",
+          payT2: "<b>International:</b> SWIFT bank transfer, Wise, or PayPal — details are provided when your order is confirmed.",
+          payT3: "<b>After paying,</b> send your transfer receipt via WhatsApp so your order can be processed right away.",
+          payC1h: "Crypto — USDT",
+          payC1: "<b>We accept USDT crypto payments</b> — handy for international buyers who prefer not to use a cross-border bank transfer.",
+          payC2: "<b>No wallet address is shown on this website.</b> Once your order is confirmed, message us on WhatsApp or WeChat to request the current USDT payment address.",
+          payC3: "<b>After paying,</b> send your transaction proof / TX hash via WhatsApp or WeChat — your order is processed as soon as the payment is confirmed.",
+          payCta: "Ask About Payment on WhatsApp",
+          payMsg: "Hello Pearl of Lombok, I'd like to pay with USDT (crypto). Please share the USDT payment address once my order is confirmed. Thank you.",
           shipH: "Domestic & international shipping", shipP: "We ship from Mataram, Lombok, West Nusa Tenggara to all of Indonesia — and worldwide via insured international couriers with full tracking.",
           shipDh: "Domestic — Indonesia",
           shipD1: "<b>Couriers:</b> JNE, J&T, and SiCepat — all insured, with tracking numbers.",
@@ -730,7 +788,7 @@
           fq1: "Are the pearls really genuine?", fa1: "Yes. Every saltwater pearl comes with a certificate of authenticity from a gemological laboratory, and you can request macro photos/videos of the item before paying. There is a 7-day exchange guarantee if the item you receive does not match its description.",
           fq2: "Can I place a custom order?", fa2: "Yes. Tell us on WhatsApp what you'd like to make — a necklace, bracelet, ring, earrings, pendant, and more. We supply the sea pearls in the grade, size, color, and quantity you need; the making can be done by you or your own jeweler.",
           fq3: "How much is shipping and how long does delivery take?", fa3: "We ship from Mataram, Lombok, West Nusa Tenggara with insured couriers: 2–4 days for Java–Bali and 3–7 days for other parts of Indonesia. Internationally via DHL/FedEx/EMS: 3–5 business days to Southeast Asia, 5–10 days to Asia, Australia & Europe, and 7–14 days to the Americas. Shipping is calculated per address when you confirm on WhatsApp; import taxes in the destination country are the buyer's responsibility.",
-          fq4: "How do I pay?", fa4: "Bank transfer (BCA, BRI, Mandiri) or QRIS once stock and the total price are confirmed. International buyers can pay by SWIFT bank transfer, Wise, or PayPal. Payment is only made after you receive photos/videos of the exact item that will be shipped.",
+          fq4: "How do I pay?", fa4: "Bank transfer (BCA, BRI, Mandiri) or QRIS once stock and the total price are confirmed. International buyers can pay by SWIFT bank transfer, Wise, or PayPal. We also accept USDT crypto payments — the wallet address is shared via WhatsApp or WeChat after your order is confirmed (it is not published on this site), and you send the transaction proof / TX hash in the same chat for confirmation. Payment is only made after you receive photos/videos of the exact item that will be shipped.",
           fq5: "Is there wholesale pricing?", fa5: "Yes. The price per pearl follows the per-gram range of its grade, its size (mm), and its weight — and is always confirmed on WhatsApp. For orders over 50 pearls, ask about wholesale pricing; ideal for jewelers and resellers.",
           fq6: "Do you serve buyers outside Indonesia?", fa6: "Yes. Prices are given on WhatsApp only — in Indonesian rupiah, or in US dollars / Chinese yuan (CNY) when requested — and this catalog is available in English and Mandarin. We ship to Asia, Australia, Europe, and the Americas with full insurance and tracking.",
           footAbout: "A catalog of loose South Sea saltwater pearls from Lombok, West Nusa Tenggara. We sell loose pearls by grade only — and take custom orders: you imagine the jewelry, we supply the pearls. Shipping across Indonesia and worldwide.",
@@ -797,6 +855,18 @@
           o2h: "确认与定制", o2p: "客服会回复珍珠的真实照片/视频,以及等级、尺寸和颜色选项。如需定制,请描述您想制作的首饰。",
           o3h: "付款与发货", o3p: "印尼买家可银行转账或扫码支付(QRIS);海外买家可通过 SWIFT 电汇、Wise 或 PayPal 付款。订单将附实验室证书安全包装,投保并提供物流单号,配送全球。",
           orderCta: "立即开始咨询",
+          navPay: "付款方式",
+          payH: "付款方式", payP: "所有付款均在库存、准确价格和总金额经客服通过 WhatsApp 或微信确认后进行——本网站没有自动结账功能。我们绝不会要求您付款到确认时客服提供的账户或地址以外的任何账户或地址。",
+          payT1h: "银行转账与在线支付",
+          payT1: "<b>印度尼西亚:</b>银行转账或 QRIS——账户信息在订单确认后由客服通过 WhatsApp 提供;本网站不公布银行账号。",
+          payT2: "<b>海外:</b>SWIFT 银行电汇、Wise 或 PayPal——详情在订单确认时提供。",
+          payT3: "<b>付款后,</b>请通过 WhatsApp 发送转账凭证,以便我们及时处理您的订单。",
+          payC1h: "加密货币 — USDT",
+          payC1: "<b>我们接受 USDT 加密货币付款</b>——适合不想使用跨境银行转账的海外买家。",
+          payC2: "<b>本网站不显示钱包地址。</b>订单确认后,请通过 WhatsApp 或微信联系我们,索取当前有效的 USDT 收款地址。",
+          payC3: "<b>付款后,</b>请通过 WhatsApp 或微信发送交易凭证 / TX 哈希——付款确认后我们即处理您的订单。",
+          payCta: "通过 WhatsApp 咨询付款",
+          payMsg: "您好,Pearl of Lombok,我想用 USDT(加密货币)付款。订单确认后,请告知我 USDT 收款地址,谢谢。",
           shipH: "国内与国际配送", shipP: "我们从印度尼西亚西努沙登加拉省龙目岛马塔兰发货,配送印尼全国——并通过投保的国际快递配送全球,全程可追踪。",
           shipDh: "国内配送——印度尼西亚",
           shipD1: "<b>快递:</b>JNE、J&T 和 SiCepat——均已投保,附物流单号。",
@@ -814,7 +884,7 @@
           fq1: "珍珠是真的吗?", fa1: "是的。每颗海水珍珠都附有宝石学实验室出具的真品证书,付款前您也可以索取产品的微距照片/视频。如收到的产品与描述不符,可享 7 天换货保障。",
           fq2: "可以定制订购吗?", fa2: "可以。通过 WhatsApp 告诉我们您想制作的首饰——项链、手链、戒指、耳环、吊坠等等。我们按您需要的等级、尺寸、颜色和数量提供海水珍珠散珠;制作可由您自己或您的珠宝匠完成。",
           fq3: "运费多少?配送需要多久?", fa3: "从印度尼西亚西努沙登加拉省龙目岛马塔兰发货,使用投保快递:爪哇–巴厘 2–4 天,印尼其他地区 3–7 天。国际配送通过 DHL/FedEx/EMS:东南亚 3–5 个工作日,亚洲、澳大利亚和欧洲 5–10 天,美洲 7–14 天。运费在 WhatsApp 确认时按地址计算;目的地国家的进口税由买家承担。",
-          fq4: "如何付款?", fa4: "库存和总价经客服确认后,可通过银行转账(BCA、BRI、Mandiri)或 QRIS 付款。海外买家可通过 SWIFT 银行电汇、Wise 或 PayPal 付款。所有付款都在您收到将要发货产品的照片/视频之后进行。",
+          fq4: "如何付款?", fa4: "库存和总价经客服确认后,可通过银行转账(BCA、BRI、Mandiri)或 QRIS 付款。海外买家可通过 SWIFT 银行电汇、Wise 或 PayPal 付款。我们也接受 USDT 加密货币付款——钱包地址在订单确认后通过 WhatsApp 或微信提供(不在本网站公布),付款后请在同一聊天中发送交易凭证 / TX 哈希以便确认。所有付款都在您收到将要发货产品的照片/视频之后进行。",
           fq5: "有批发价吗?", fa5: "有。每颗价格取决于其等级的每克区间、尺寸(毫米)和重量——均通过 WhatsApp 确认。购买 50 颗以上可咨询批发价——非常适合珠宝匠和经销商。",
           fq6: "接待海外买家吗?", fa6: "接待。价格仅通过 WhatsApp 提供——可按要求以印尼盾、美元或人民币(CNY)报价——本目录提供中文版本。我们配送亚洲、澳大利亚、欧洲和美洲,全程保险并提供物流单号。",
           footAbout: "来自印度尼西亚西努沙登加拉省龙目岛的南海海水珍珠散珠目录。我们只按等级销售散珠——并承接定制订购:您来想象首饰,我们提供珍珠。配送印尼全国及全球各地。",
@@ -908,6 +978,8 @@
         });
         var wc = document.getElementById("waCustom");
         if(wc) wc.href = waLink(t("customMsg"));
+        var wp = document.getElementById("waPay");
+        if(wp) wp.href = waLink(t("payMsg"));
       }
 
       var grid = document.getElementById("grid");
