@@ -181,6 +181,10 @@
       .custom-box .ostep p{color:#c9d4c6}
       .custom-box .ostep .n{color:#d9b877}
       @media (max-width:720px){ .custom-box{padding:28px 20px} }
+      .custom-wx{margin-top:26px;text-align:center;color:#c9d4c6;font-size:.97rem}
+      .custom-wx .wx-id{color:#f7f1de}
+      .custom-box .copy-btn{background:rgba(255,255,255,.08);border-color:rgba(243,234,211,.4);color:#f1ead8}
+      .custom-box .copy-btn:hover{border-color:#d9b877;color:#d9b877}
 
       /* Shipping */
       .ship-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -354,6 +358,7 @@
             <div class="order-cta">
               <a class="btn btn-wa" id="waCustom" href="#" target="_blank" rel="noopener" data-i18n="customCta">Pesan Custom via WhatsApp</a>
             </div>
+            <p class="custom-wx"><span data-i18n="customWxLabel">Atau hubungi kami lewat WeChat untuk pesanan custom (cocok untuk pelanggan dari Tiongkok):</span> <span class="wx-id">wxid_59wth6vl2ztt22</span><button class="copy-btn" id="wxCopyCustom" type="button" data-i18n="copyBtn">Salin ID</button></p>
           </div>
         </div>
       </section>
@@ -656,6 +661,7 @@
           cs2h: "Kami pilihkan butirannya", cs2p: "Kami carikan butiran mutiara laut yang cocok dari stok grade A, AA, dan AAA, lengkap dengan foto per butir dan harga via WhatsApp.",
           cs3h: "Butiran dikirim ke Anda", cs3p: "Setelah pembayaran terkonfirmasi, butiran dikemas aman beserta sertifikat dan dikirim berasuransi ke alamat Anda — di Indonesia maupun luar negeri.",
           customCta: "Pesan Custom via WhatsApp",
+          customWxLabel: "Atau hubungi kami lewat WeChat untuk pesanan custom (cocok untuk pelanggan dari Tiongkok):",
           customMsg: "Halo Pearl of Lombok, saya mau pesan custom.\n\nYang ingin saya buat: (jelaskan di sini — misalnya kalung, gelang, cincin, anting, liontin, atau lainnya)\nPerkiraan butiran yang dibutuhkan: (grade, ukuran, warna, jumlah — boleh dikosongkan dulu)\n\nMohon dibantu pilihan butiran mutiara lautnya. Terima kasih.",
           rangeLabel: "Kisaran harga", rangeShort: "Kisaran per gram · harga pasti dikonfirmasi via WhatsApp",
           rangeNote: "Harga di atas adalah kisaran per gram. Harga pasti dikonfirmasi lewat WhatsApp — harga per gram naik mengikuti ukuran dan berat per butir: semakin besar butirnya, semakin tinggi harga per gramnya.",
@@ -739,6 +745,7 @@
           cs2h: "We hand-pick your pearls", cs2p: "We find matching sea pearls from our grade A, AA, and AAA stock, with a photo of each pearl and the price on WhatsApp.",
           cs3h: "Your pearls are shipped to you", cs3p: "Once payment is confirmed, the pearls are packed securely with their certificate and shipped insured to your address — in Indonesia or worldwide.",
           customCta: "Order Custom via WhatsApp",
+          customWxLabel: "Or reach us on WeChat for your custom order (handy for customers in China):",
           customMsg: "Hello Pearl of Lombok, I'd like to place a custom order.\n\nWhat I'd like to make: (describe it here — e.g. a necklace, bracelet, ring, earrings, pendant, or something else)\nPearls I might need: (grade, size, color, quantity — can be left blank for now)\n\nPlease help me choose the right loose sea pearls. Thank you.",
           rangeLabel: "Price range", rangeShort: "Indicative range per gram · exact price confirmed on WhatsApp",
           rangeNote: "Prices above are indicative ranges per gram. The exact price is confirmed on WhatsApp — the per-gram price rises with each pearl's size and weight: the larger the pearl, the higher its price per gram.",
@@ -822,6 +829,7 @@
           cs2h: "我们为您挑选珍珠", cs2p: "我们从 A、AA、AAA 级库存中为您找到合适的海水珍珠,并通过 WhatsApp 发送每颗珍珠的照片和价格。",
           cs3h: "珍珠寄送给您", cs3p: "付款确认后,珍珠将附证书安全包装,投保寄送到您的地址——印尼国内或全球各地。",
           customCta: "通过 WhatsApp 定制订购",
+          customWxLabel: "也可以通过微信联系我们定制订购:",
           customMsg: "您好,Pearl of Lombok,我想定制订购。\n\n我想制作的是:(请在此填写——例如项链、手链、戒指、耳环、吊坠或其他)\n大概需要的珍珠:(等级、尺寸、颜色、数量——可先留空)\n\n请帮我挑选合适的海水珍珠散珠,谢谢。",
           rangeLabel: "价格区间", rangeShort: "每克参考区间 · 准确价格通过 WhatsApp 确认",
           rangeNote: "以上为每克参考价格区间。准确价格通过 WhatsApp 确认——每克价格随每颗珍珠的尺寸和重量上升:珍珠越大,每克价格越高。",
@@ -1011,12 +1019,12 @@
 
       // ===== Salin ID WeChat =====
       var WECHAT_ID = "wxid_59wth6vl2ztt22";
-      var wxBtn = document.getElementById("wxCopy");
-      if(wxBtn){
-        wxBtn.addEventListener("click", function(){
+      function bindWxCopy(btn){
+        if(!btn) return;
+        btn.addEventListener("click", function(){
           function done(){
-            wxBtn.textContent = t("copiedBtn");
-            setTimeout(function(){ wxBtn.textContent = t("copyBtn"); }, 2000);
+            btn.textContent = t("copiedBtn");
+            setTimeout(function(){ btn.textContent = t("copyBtn"); }, 2000);
           }
           function fallback(){
             var ta = document.createElement("textarea");
@@ -1032,6 +1040,8 @@
           } else { fallback(); }
         });
       }
+      bindWxCopy(document.getElementById("wxCopy"));
+      bindWxCopy(document.getElementById("wxCopyCustom"));
 
       setWaLinks();
       render();
